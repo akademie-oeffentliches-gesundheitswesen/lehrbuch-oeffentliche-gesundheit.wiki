@@ -71,4 +71,6 @@ I have questions like:
 
 To be done next
 
+# Notes
 
+For the moment I'm just working on a **local copy** of the theme as it comes from the maker and making the SASS and other configurations needed to enable the styling list [here](https://docs.google.com/document/d/1f59BX8Chs-GUkMYYzY0sa2P3d9OMmwMJB7ArB9lzJIA/edit#heading=h.s799g6rmvv8n). 
