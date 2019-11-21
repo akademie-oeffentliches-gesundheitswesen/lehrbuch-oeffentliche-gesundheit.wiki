@@ -42,6 +42,26 @@ The workflow is a manual process that will be automated at some time, but is aim
 * Send publication to GitHub and GitHub pages
 * Rinse Repeat
 
+## Workflow guide
+
+_What I need help with here is the sequence of the steps involved and how specific key parts are configured. What I would suggest is that we get a video call to talk through the steps or we document them some other way here._ 
+
+I have questions like:
+
+* Whats the basic setup
+* How are you configuring the theme to be available locally and on GitHub
+* Setting source and output locations for Jekyll
+* How do you get the copy of the theme to edit locally
+* Are you using gh-branch or /docs to serve GitHub pages from?
+
+### Guide
+
+(I will add in more detail, but for the moment just getting the basics in)
+
+1. Confirm that packages are installed: Ruby; Jekyll; Bundler; R
+
+* Ruby -v; Jekyll -v; Bundler -v
+
 ## Additional publishing support work
 
 * Metadata
