@@ -1,6 +1,4 @@
 
-# FAQ and Notes
-
 ## Whats the basic setup?
 See installation 
 

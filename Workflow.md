@@ -1,6 +1,4 @@
 
-# The workflow
-
 ## Major steps in work process
 * Set up you system (see [Installation Guide](Installation))
 * Sign off book in Fidus Writer 

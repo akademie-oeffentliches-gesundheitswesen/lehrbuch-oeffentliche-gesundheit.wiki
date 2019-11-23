@@ -1,7 +1,6 @@
 
-# Installation
-
 ## Useful knowledge
+
 1. Basics of working with git and github. See [Github Help](https://help.github.com/en/github) for a complete overview or some of youtube tutorials on that topic for an introduction 
 2. Basics of working with jekyll. See [Jekyll docs](https://jekyllrb.com/docs/)
 3. Information on [the theme Just the docs](https://pmarsceill.github.io/just-the-docs/)
