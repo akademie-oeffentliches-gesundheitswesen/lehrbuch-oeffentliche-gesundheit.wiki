@@ -18,6 +18,12 @@
 * Fidus Writer account at https://handbuch.io/ 
 
 
+### Guide
+
+1. Confirm that packages are installed: Ruby; Jekyll; Bundler; R
+* Ruby -v; Jekyll -v; Bundler -v
+
+
 ## Workflow guide
 
 I have questions like:
